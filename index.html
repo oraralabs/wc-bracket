@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>World Cup 2026 — Bracket Predictor</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">★</span>
+      <div>
+        <h1>World Cup 2026 — Bracket Predictor</h1>
+        <p class="subtitle">Pick every match. No login. Saved in your browser.</p>
+      </div>
+    </div>
+    <div class="actions">
+      <div id="sync-status" class="sync-status"></div>
+      <button id="sync-btn" class="btn-ghost">Sync now</button>
+      <button id="autofill-btn" class="btn-ghost">Random fill</button>
+      <button id="reset-btn" class="btn-ghost">Reset picks</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="group-stage">
+      <div class="section-head">
+        <h2>Group stage</h2>
+        <p>Click a team in a match to mark them as the winner. Click again for a draw.</p>
+      </div>
+      <div id="groups-grid" class="groups-grid"></div>
+    </section>
+
+    <section id="third-pool">
+      <div class="section-head">
+        <h2>Best third-placed teams</h2>
+        <p>The 8 highest-ranked third-place teams advance. Ranking auto-updates.</p>
+      </div>
+      <div id="thirds-list" class="thirds-list"></div>
+    </section>
+
+    <section id="knockout">
+      <div class="section-head">
+        <h2>Knockout bracket</h2>
+        <p>Click a team to advance them. Hover a team to highlight their path.</p>
+      </div>
+      <div id="bracket" class="bracket"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Bracket data based on the FIFA 2026 final draw of 5 Dec 2025.
+       Live results pulled from
+       <a href="https://github.com/openfootball/worldcup.json" target="_blank" rel="noopener">openfootball/worldcup.json</a>
+       — community-maintained, may lag real-time by a few hours.
+       Third-place slotting uses a simplified deterministic rule, not FIFA's full combinatorial table.</p>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
